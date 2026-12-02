@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>4Kopen - Wiki - hardware</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="pages-list">
+            <a class="btn-page btn-home" href="/">🏠</a>
+            <a class="btn-page" href="/hardware.html">Hardware</a>
+            <a class="btn-page" href="/software.html">Software</a>
+            <a class="btn-page" href="/info.html">Information</a>
+            <a class="btn-page" href="/credit.html">Credits</a>
+        </div>
+        <h1 class="header-title">4Kopen</h1>
+    </header>
+
+    <main>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Component</th>
+                    <th>Specification</th>
+                    <th>Information</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>CPU / SoC</td>
+                    <td>STMicroelectronics STiH418</td>
+                    <td>
+                        Quad-core ARM Cortex-A9 @ 1.2 GHz,
+                        quad-core Mali-400 GPU,
+                        4x ST231 DSP @ 650 MHz.
+                    </td>
+                </tr>
+                <tr>
+                    <td>RAM</td>
+                    <td>2 GB DDR3 @ 2133 MHz</td>
+                    <td>System memory</td>
+                </tr>
+                <tr>
+                    <td>Storage</td>
+                    <td>MicroSD, eSATA</td>
+                    <td>MicroSD card socket and external SATA storage interface.</td>
+                </tr>
+                <tr>
+                    <td>Video & Audio</td>
+                    <td>
+                        HDMI 2.0 output<br>
+                        HDMI 1.4 input<br>
+                        3.5 mm AV jack
+                    </td>
+                    <td>
+                        HDMI output: up to 2160p60.<br>
+                        HDMI input: up to 2160p30.<br>
+                        Ultra HD decoding up to 2160p60.<br>
+                        Full HD encoding up to 1080p60.<br>
+                        Composite video and stereo audio.
+                    </td>
+                </tr>
+                <tr>
+                    <td>Networking</td>
+                    <td>
+                        Gigabit Ethernet<br>
+                        Wi-Fi 802.11b/g/n
+                    </td>
+                    <td>
+                        10/100/1000 Mbps Ethernet.
+                        Wi-Fi 4 module installed on Mini PCIe.
+                    </td>
+                </tr>
+                <tr>
+                    <td>USB</td>
+                    <td>
+                        1x USB 3.0<br>
+                        2x USB 2.0
+                    </td>
+                    <td>USB host connectivity.</td>
+                </tr>
+                <tr>
+                    <td>Expansion</td>
+                    <td>
+                        Mini PCIe<br>
+                        40-pin GPIO
+                    </td>
+                    <td>
+                        Mini PCIe slot with Wi-Fi module.
+                        40-pin GPIO expansion header.
+                    </td>
+                </tr>
+                <tr>
+                    <td>Debugging</td>
+                    <td>JTAG header</td>
+                    <td>Hardware debugging interface.</td>
+                </tr>
+                <tr>
+                    <td>Misc - Reset button</td>
+                    <td>Hardware Reset</td>
+                    <td>Physical reset button.</td>
+                </tr>
+                <tr>
+                    <td>Power Supply</td>
+                    <td>12V DC</td>
+                    <td>12V direct current power input.</td>
+                </tr>
+                <tr>
+                    <td>Dimensions</td>
+                    <td>To be confirmed</td>
+                    <td>Dimensions not documented in the available specifications.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Sources</h2>
+
+
+        <table border="1">
+            <tr>
+                <th>Source</th>
+                <th>Usage</th>
+            </tr>
+            <tr>
+                <td>
+                    <a href="https://www.cnx-software.com/2019/02/22/4kopen-uhd-video-linux-development-platform-stmicro-stih418/">
+                        CNX Software
+                    </a>
+                </td>
+                <td>Main reference for specifications</td>
+            </tr>
+            <tr>
+                <td>
+                    <a href="https://lkml.rescloud.iu.edu/2101.3/06696.html">
+                        Linux Kernel
+                    </a>
+                </td>
+                <td>Hardware and Device Tree confirmation</td>
+            </tr>
+            <tr>
+                <td>
+                    <a href="https://www.st.com/resource/en/data_brief/stih418.pdf">
+                        STMicroelectronics
+                    </a>
+                </td>
+                <td>Official SoC documentation</td>
+            </tr>
+            <tr>
+                <td>
+                    <a href="https://www.kernel.org/doc/html/latest/arm/sti/stih418-overview.html">
+                        Linux Kernel
+                    </a>
+                </td>
+                <td>Processor architecture</td>
+            </tr>
+        </table>
+
+    </main>
+</body>
+</html>
