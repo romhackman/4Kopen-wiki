@@ -24,6 +24,24 @@ html,body {
     font-size: 48px;
 }
 
+.top-main-home {
+    display: flex;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 20px;
+}
+
+.top-main-home img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.top-main-home p {
+    margin: 0;
+    padding-right: 10px;
+}
+
 .pages-list {
     margin-top: 10px;
     padding-top: 10px;
