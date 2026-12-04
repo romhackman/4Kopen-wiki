@@ -1,3 +1,4 @@
+
 :root {
     --bg-color: transparent;
     --bg-btn-color: #ffd200;
@@ -7,6 +8,7 @@
     --border: #525a63;
 }
 
+/* Bannière */
 .header-banner {
     display: block;
     margin: 0 auto;
@@ -14,24 +16,73 @@
     height: auto;
 }
 
+/* Conteneur principal */
 .top-main-home {
     display: flex;
-    grid-template-columns: 1fr 1fr;
     align-items: center;
     gap: 20px;
-    padding: 10px;
-}
-
-.top-main-home img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-.top-main-home p {
-    margin: 0;
     padding: 20px;
+}
+
+/* Image : 50% */
+.top-main-home img {
+    width: calc(50% - 10px);
+    height: auto;
+    object-fit: contain;
+    display: block;
+    border-radius: 15px;
+}
+
+/* Texte : 50% */
+.top-main-home p {
+    box-sizing: border-box;
+    width: calc(50% - 10px);
+    margin: 0;
+    padding: clamp(20px, 2.5vw, 45px);
+
     background-color: var(--blue);
     color: white;
     border-radius: 15px;
+
+    /* Taille adaptative du texte */
+    font-size: clamp(18px, 2vw, 34px);
+
+    /* Espacement entre les lignes */
+    line-height: 1.7;
+}
+
+/* Liens dans le texte */
+.top-main-home p a {
+    color: var(--yellow);
+    text-decoration: underline;
+    transition: color 0.2s ease;
+}
+
+.top-main-home p a:hover {
+    color: white;
+}
+
+/* Responsive tablette et mobile */
+@media (max-width: 768px) {
+
+    .top-main-home {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .top-main-home img,
+    .top-main-home p {
+        width: 100%;
+    }
+
+    .top-main-home p {
+        font-size: clamp(19px, 4.5vw, 27px);
+        line-height: 1.6;
+        padding: 22px;
+    }
+
+    .header-banner {
+        width: 60%;
+    }
 }
