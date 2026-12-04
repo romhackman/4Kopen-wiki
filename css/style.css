@@ -98,3 +98,30 @@ th {
 .sources {
     padding: 10px;
 }
+
+.footer-content {
+    color: white;
+    background-color: rgb(3, 35, 75);
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    font-size: 20px;
+    padding: 10px 5px;
+}
+
+.column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.column a {
+    color: #767c84;
+}
+
+/* Séparation entre les colonnes */
+.column + .column {
+    border-left: 1px solid rgba(255, 255, 255, 0.4);
+    padding-left: 30px;
+}
+
