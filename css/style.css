@@ -94,3 +94,7 @@ th {
   background-color: var(--yellow);
   color: white;
 }
+
+.sources {
+    padding: 10px;
+}

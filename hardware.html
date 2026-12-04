@@ -3,7 +3,8 @@
 <html>
 <head>
     <title>4Kopen - Wiki - hardware</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/hardware.css">
 </head>
 <body>
 
@@ -15,150 +16,337 @@
             <a class="btn-page" href="info.html">Information</a>
             <a class="btn-page" href="credit.html">Credits</a>
         </div>
-        <h1 class="header-title">4Kopen</h1>
+        <h1 class="header-title">4Kopen - Hardware</h1>
     </header>
 
     <main>
 
-        <img src="img/4Kopen-STMicro-4K-UHD-development-board.jpg" alt="board hardware img (source : https://www.electronics-lab.com/news/4kopen-4k-uhd-video-development-platform-features-stmicro-stih418-media-processor/)" width="600" height="400" loading="lazy">
+        <div class="Top-page-hardware">
 
-        <table border="1">
-            <thead>
-                <tr>
-                    <th>Component</th>
-                    <th>Specification</th>
-                    <th>Information</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>CPU / SoC</td>
-                    <td>STMicroelectronics STiH418</td>
-                    <td>
-                        Quad-core ARM Cortex-A9 @ 1.2 GHz,
-                        quad-core Mali-400 GPU,
-                        4x ST231 DSP @ 650 MHz.
-                    </td>
-                </tr>
-                <tr>
-                    <td>RAM</td>
-                    <td>2 GB DDR3 @ 2133 MHz</td>
-                    <td>System memory</td>
-                </tr>
-                <tr>
-                    <td>Storage</td>
-                    <td>MicroSD, eSATA</td>
-                    <td>MicroSD card socket and external SATA storage interface.</td>
-                </tr>
-                <tr>
-                    <td>Video & Audio</td>
-                    <td>
-                        HDMI 2.0 output<br>
-                        HDMI 1.4 input<br>
-                        3.5 mm AV jack
-                    </td>
-                    <td>
-                        HDMI output: up to 2160p60.<br>
-                        HDMI input: up to 2160p30.<br>
-                        Ultra HD decoding up to 2160p60.<br>
-                        Full HD encoding up to 1080p60.<br>
-                        Composite video and stereo audio.
-                    </td>
-                </tr>
-                <tr>
-                    <td>Networking</td>
-                    <td>
-                        Gigabit Ethernet<br>
-                        Wi-Fi 802.11b/g/n
-                    </td>
-                    <td>
-                        10/100/1000 Mbps Ethernet.
-                        Wi-Fi 4 module installed on Mini PCIe.
-                    </td>
-                </tr>
-                <tr>
-                    <td>USB</td>
-                    <td>
-                        1x USB 3.0<br>
-                        2x USB 2.0
-                    </td>
-                    <td>USB host connectivity.</td>
-                </tr>
-                <tr>
-                    <td>Expansion</td>
-                    <td>
-                        Mini PCIe<br>
-                        40-pin GPIO
-                    </td>
-                    <td>
-                        Mini PCIe slot with Wi-Fi module.
-                        40-pin GPIO expansion header.
-                    </td>
-                </tr>
-                <tr>
-                    <td>Debugging</td>
-                    <td>JTAG header</td>
-                    <td>Hardware debugging interface.</td>
-                </tr>
-                <tr>
-                    <td>Misc - Reset button</td>
-                    <td>Hardware Reset</td>
-                    <td>Physical reset button.</td>
-                </tr>
-                <tr>
-                    <td>Power Supply</td>
-                    <td>12V DC</td>
-                    <td>12V direct current power input.</td>
-                </tr>
-                <tr>
-                    <td>Dimensions</td>
-                    <td>To be confirmed</td>
-                    <td>Dimensions not documented in the available specifications.</td>
-                </tr>
-            </tbody>
-        </table>
+            <div class="summary">
 
-        <h2>Sources</h2>
+            <img src="img/4Kopen-STMicro-4K-UHD-development-board.jpg" alt="board hardware img (source : https://www.electronics-lab.com/news/4kopen-4k-uhd-video-development-platform-features-stmicro-stih418-media-processor/)" width="600" height="400" loading="lazy">
+               
+                <div class="summary-content">
+
+                    <h2>Summary</h2>
+
+                    <ul>
+                        <li><a href="#Component">Component</a></li>
+                        <li><a href="#PIN-GPIO-hardware">PIN & GPIO</a></li>
+                        <li><a href="#sources">Sources</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="Component">
+
+            <table id="Component" border="1">
+                <thead>
+                    <tr>
+                        <th>Component</th>
+                        <th>Specification</th>
+                        <th>Information</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>CPU / SoC</td>
+                        <td>STMicroelectronics STiH418</td>
+                        <td>
+                            Quad-core ARM Cortex-A9 @ 1.2 GHz,
+                            quad-core Mali-400 GPU,
+                            4x ST231 DSP @ 650 MHz.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>RAM</td>
+                        <td>2 GB DDR3 @ 2133 MHz</td>
+                        <td>System memory</td>
+                    </tr>
+                    <tr>
+                        <td>Storage</td>
+                        <td>MicroSD, eSATA</td>
+                        <td>MicroSD card socket and external SATA storage interface.</td>
+                    </tr>
+                    <tr>
+                        <td>Video & Audio</td>
+                        <td>
+                            HDMI 2.0 output<br>
+                            HDMI 1.4 input<br>
+                            3.5 mm AV jack
+                        </td>
+                        <td>
+                            HDMI output: up to 2160p60.<br>
+                            HDMI input: up to 2160p30.<br>
+                            Ultra HD decoding up to 2160p60.<br>
+                            Full HD encoding up to 1080p60.<br>
+                            Composite video and stereo audio.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Networking</td>
+                        <td>
+                            Gigabit Ethernet<br>
+                            Wi-Fi 802.11b/g/n
+                        </td>
+                        <td>
+                            10/100/1000 Mbps Ethernet.
+                            Wi-Fi 4 module installed on Mini PCIe.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>USB</td>
+                        <td>
+                            1x USB 3.0<br>
+                            2x USB 2.0
+                        </td>
+                        <td>USB host connectivity.</td>
+                    </tr>
+                    <tr>
+                        <td>Expansion</td>
+                        <td>
+                            Mini PCIe<br>
+                            40-pin GPIO
+                        </td>
+                        <td>
+                            Mini PCIe slot with Wi-Fi module.
+                            40-pin GPIO expansion header.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Debugging</td>
+                        <td>JTAG header</td>
+                        <td>Hardware debugging interface.</td>
+                    </tr>
+                    <tr>
+                        <td>Misc - Reset button</td>
+                        <td>Hardware Reset</td>
+                        <td>Physical reset button.</td>
+                    </tr>
+                    <tr>
+                        <td>Power Supply</td>
+                        <td>12V DC</td>
+                        <td>12V direct current power input.</td>
+                    </tr>
+                    <tr>
+                        <td>Dimensions</td>
+                        <td>To be confirmed</td>
+                        <td>Dimensions not documented in the available specifications.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+        <hr>
+
+        <div id="PIN-GPIO-hardware" class="PIN-GPIO-hardware">
+
+            <h2>PIN and GPIO</h2>
+
+            <div class="gpio-container-info">
+
+                <img src="img/Raspberry-Pi-GPIO-Header-with-Photo-768x512.png" alt="PIN and GPIO (source : https://www.raspberrypi-spy.co.uk/2012/06/simple-guide-to-the-rpi-gpio-header-and-pins/)" loading="lazy">
+
+                <table border="1">
+                    <thead>
+                        <tr>
+                        <th>Fonction</th>
+                        <th>Broche</th>
+                        <th>Broche</th>
+                        <th>Fonction</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                        <td>3V3 Power</td>
+                        <td>1</td>
+                        <td>2</td>
+                        <td>5V Power</td>
+                        </tr>
+                        <tr>
+                        <td>GPIO2 (SDA1 I2C)</td>
+                        <td>3</td>
+                        <td>4</td>
+                        <td>5V Power</td>
+                        </tr>
+                        <tr>
+                        <td>GPIO3 (SCL1 I2C)</td>
+                        <td>5</td>
+                        <td>6</td>
+                        <td>Ground</td>
+                        </tr>
+                        <tr>
+                        <td>GPIO4 (1-wire)</td>
+                        <td>7</td>
+                        <td>8</td>
+                        <td>GPIO14 (UART0_TXD)</td>
+                        </tr>
+                        <tr>
+                        <td>Ground</td>
+                        <td>9</td>
+                        <td>10</td>
+                        <td>GPIO15 (UART0_RXD)</td>
+                        </tr>
+                        <tr>
+                        <td>GPIO17</td>
+                        <td>11</td>
+                        <td>12</td>
+                        <td>GPIO18 (PCM_CLK)</td>
+                        </tr>
+                        <tr>
+                        <td>GPIO27</td>
+                        <td>13</td>
+                        <td>14</td>
+                        <td>Ground</td>
+                        </tr>
+                        <tr>
+                        <td>GPIO22</td>
+                        <td>15</td>
+                        <td>16</td>
+                        <td>GPIO23</td>
+                        </tr>
+                        <tr>
+                        <td>3V3 Power</td>
+                        <td>17</td>
+                        <td>18</td>
+                        <td>GPIO24</td>
+                        </tr>
+                        <tr>
+                        <td>GPIO10 (SPI0_MOSI)</td>
+                        <td>19</td>
+                        <td>20</td>
+                        <td>Ground</td>
+                        </tr>
+                        <tr>
+                        <td>GPIO9 (SPI0_MISO)</td>
+                        <td>21</td>
+                        <td>22</td>
+                        <td>GPIO25</td>
+                        </tr>
+                        <tr>
+                        <td>GPIO11 (SPI0_SCLK)</td>
+                        <td>23</td>
+                        <td>24</td>
+                        <td>GPIO8 (SPI0_CE0_N)</td>
+                        </tr>
+                        <tr>
+                        <td>Ground</td>
+                        <td>25</td>
+                        <td>26</td>
+                        <td>GPIO7 (SPI0_CE1_N)</td>
+                        </tr>
+                        <tr>
+                        <td>ID_SD (I2C ID EEPROM)</td>
+                        <td>27</td>
+                        <td>28</td>
+                        <td>ID_SC (I2C ID EEPROM)</td>
+                        </tr>
+                        <tr>
+                        <td>GPIO5</td>
+                        <td>29</td>
+                        <td>30</td>
+                        <td>Ground</td>
+                        </tr>
+                        <tr>
+                        <td>GPIO6</td>
+                        <td>31</td>
+                        <td>32</td>
+                        <td>GPIO12</td>
+                        </tr>
+                        <tr>
+                        <td>GPIO13</td>
+                        <td>33</td>
+                        <td>34</td>
+                        <td>Ground</td>
+                        </tr>
+                        <tr>
+                        <td>GPIO19</td>
+                        <td>35</td>
+                        <td>36</td>
+                        <td>GPIO16</td>
+                        </tr>
+                        <tr>
+                        <td>GPIO26</td>
+                        <td>37</td>
+                        <td>38</td>
+                        <td>GPIO20</td>
+                        </tr>
+                        <tr>
+                        <td>Ground</td>
+                        <td>39</td>
+                        <td>40</td>
+                        <td>GPIO21</td>
+                        </tr>
+                    </tbody>
+                    </table>
+            
+            </div>
+
+        </div>    
+
+        <hr>
+
+        <div class="sources">
+
+            <h2 id="sources">Sources</h2>
 
 
-        <table border="1">
-            <tr>
-                <th>Source</th>
-                <th>Usage</th>
-            </tr>
-            <tr>
-                <td>
-                    <a href="https://www.cnx-software.com/2019/02/22/4kopen-uhd-video-linux-development-platform-stmicro-stih418/">
-                        CNX Software
-                    </a>
-                </td>
-                <td>Main reference for specifications</td>
-            </tr>
-            <tr>
-                <td>
-                    <a href="https://lkml.rescloud.iu.edu/2101.3/06696.html">
-                        Linux Kernel
-                    </a>
-                </td>
-                <td>Hardware and Device Tree confirmation</td>
-            </tr>
-            <tr>
-                <td>
-                    <a href="https://www.st.com/resource/en/data_brief/stih418.pdf">
-                        STMicroelectronics
-                    </a>
-                </td>
-                <td>Official SoC documentation</td>
-            </tr>
-            <tr>
-                <td>
-                    <a href="https://www.kernel.org/doc/html/latest/arm/sti/stih418-overview.html">
-                        Linux Kernel
-                    </a>
-                </td>
-                <td>Processor architecture</td>
-            </tr>
-        </table>
+            <table border="1">
+                <tr>
+                    <th>Source</th>
+                    <th>Usage</th>
+                </tr>
+                <tr>
+                    <td>
+                        <a href="https://www.cnx-software.com/2019/02/22/4kopen-uhd-video-linux-development-platform-stmicro-stih418/">
+                            CNX Software
+                        </a>
+                    </td>
+                    <td>Main reference for specifications</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a href="https://lkml.rescloud.iu.edu/2101.3/06696.html">
+                            Linux Kernel
+                        </a>
+                    </td>
+                    <td>Hardware and Device Tree confirmation</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a href="https://www.st.com/resource/en/data_brief/stih418.pdf">
+                            STMicroelectronics
+                        </a>
+                    </td>
+                    <td>Official SoC documentation</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a href="https://www.kernel.org/doc/html/latest/arm/sti/stih418-overview.html">
+                            Linux Kernel
+                        </a>
+                    </td>
+                    <td>Processor architecture</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a href="https://www.raspberrypi-spy.co.uk/2012/06/simple-guide-to-the-rpi-gpio-header-and-pins/">
+                            PIN GPIO
+                        </a>
+                    </td>
+                    <td>Map pin 4kopen</td>
+                </tr>
+            </table>
+
+        </div>
 
     </main>
 </body>

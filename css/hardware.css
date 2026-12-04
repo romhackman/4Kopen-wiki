@@ -1,0 +1,89 @@
+
+:root {
+    --bg-color: transparent;
+    --bg-btn-color: #ffd200;
+    --yellow: #ffd200;
+    --btn-color: #03234b;
+    --border: #525a63;
+}
+
+.PIN-GPIO-hardware {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.PIN-GPIO-hardware h2 {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.gpio-container-info {
+    display: flex;
+    align-items: stretch;
+    gap: 25px;
+    width: 100%;
+}
+
+.gpio-container-info img {
+    width: auto;
+    height: auto;
+    max-width: 55%;
+    object-fit: contain;
+    display: block;
+    transform: rotate(90deg);
+}
+
+.gpio-container-info table {
+    width: auto;
+    flex: 0 0 auto;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.gpio-container-info th,
+.gpio-container-info td {
+    padding: 6px 10px;
+    text-align: center;
+}
+
+.summary {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+}
+
+.summary img {
+    width: 50%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    padding-bottom: 100px;
+}
+
+.summary .summary-content {
+    flex: 1;
+}
+
+.summary h2 {
+    margin-top: 0;
+}
+
+.summary a {
+    margin: 0;
+    padding-right: 10px;
+    color: var(--btn-color);
+    text-decoration: none;
+}
+
+.summary a:hover {
+    text-decoration: underline;
+}
+
+.Component {
+    padding: 10px;
+}
