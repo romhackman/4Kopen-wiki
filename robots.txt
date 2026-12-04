@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://romhackman.github.io/4Kopen-wiki/sitemap.xml
