@@ -1,4 +1,37 @@
+:root {
+    --bg-color: transparent;
+    --bg-btn-color: #ffd200;
+    --yellow: #ffd200;
+    --blue: rgb(3, 35, 75);
+    --btn-color: #03234b;
+    --border: #525a63;
+}
+
 .header-banner {
     display: block;
     margin: 0 auto;
+    width: 25%;
+    height: auto;
+}
+
+.top-main-home {
+    display: flex;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+}
+
+.top-main-home img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.top-main-home p {
+    margin: 0;
+    padding: 20px;
+    background-color: var(--blue);
+    color: white;
+    border-radius: 15px;
 }

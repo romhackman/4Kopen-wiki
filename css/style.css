@@ -3,6 +3,7 @@
     --bg-color: transparent;
     --bg-btn-color: #ffd200;
     --yellow: #ffd200;
+    --blue: rgb(3, 35, 75);
     --btn-color: #03234b;
     --border: #525a63;
 }
@@ -20,34 +21,17 @@ html,body {
 
 }
 
-.header-title {
-    font-size: 48px;
-}
-
-.top-main-home {
-    display: flex;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 20px;
-}
-
-.top-main-home img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-.top-main-home p {
-    margin: 0;
-    padding-right: 10px;
+hr {
+    width: 100%;
+    border: none;
+    border-top: 2px solid var(--blue);
+    margin: 10px 0;
 }
 
 .pages-list {
-    margin-top: 10px;
     padding-top: 10px;
     padding-bottom: 10px;
-    border-top: 2px solid var(--border);
-    border-bottom: 2px solid var(--border);
+    background-color: var(--blue);
 }
 
 .btn-page {
@@ -101,7 +85,7 @@ th {
 
 .footer-content {
     color: white;
-    background-color: rgb(3, 35, 75);
+    background-color: var(--blue);
     display: flex;
     justify-content: space-between;
     gap: 30px;
