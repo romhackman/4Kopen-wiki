@@ -1,0 +1,19 @@
+
+{
+    "id": "/4Kopen-wiki/",
+    "name": "4Kopen Wiki",
+    "short_name": "4Kopen",
+    "description": "Technical documentation and wiki for the 4Kopen STiH418 4K UHD development board. by romhackman",
+    "lang": "en",
+    "start_url": "/4Kopen-wiki/",
+    "scope": "/4Kopen-wiki/",
+    "display": "standalone",
+    "orientation": "any",
+    "theme_color": "#1e1e1e",
+    "background_color": "#ffffff",
+    "categories": [
+        "education",
+        "technology",
+        "utilities"
+    ]
+}
