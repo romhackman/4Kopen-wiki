@@ -4,6 +4,7 @@
     --bg-btn-color: #ffd200;
     --yellow: #ffd200;
     --blue: rgb(3, 35, 75);
+    --light-blue: #3CB4E6;
     --btn-color: #03234b;
     --border: #525a63;
 }
@@ -18,10 +19,13 @@
 
 /* Conteneur principal */
 .top-main-home {
+    background-color: var(--light-blue);
+    border-radius: 15px;
     display: flex;
     align-items: center;
     gap: 20px;
     padding: 20px;
+    margin: 10px;
 }
 
 /* Image : 50% */
