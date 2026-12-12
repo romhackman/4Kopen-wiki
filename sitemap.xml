@@ -1,19 +1,17 @@
-
-<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-        <loc>https://romhackman.github.io/4Kopen-wiki/</loc>
-    </url>
-    <url>
-        <loc>https://romhackman.github.io/4Kopen-wiki/hardware.html</loc>
-    </url>
-    <url>
-        <loc>https://romhackman.github.io/4Kopen-wiki/software.html</loc>
-    </url>
-    <url>
-        <loc>https://romhackman.github.io/4Kopen-wiki/info.html</loc>
-    </url>
-    <url>
-        <loc>https://romhackman.github.io/4Kopen-wiki/credits.html</loc>
-    </url>
+  <url>
+    <loc>https://romhackman.github.io/4Kopen-wiki/</loc>
+  </url>
+  <url>
+    <loc>https://romhackman.github.io/4Kopen-wiki/hardware.html</loc>
+  </url>
+  <url>
+    <loc>https://romhackman.github.io/4Kopen-wiki/software.html</loc>
+  </url>
+  <url>
+    <loc>https://romhackman.github.io/4Kopen-wiki/info.html</loc>
+  </url>
+  <url>
+    <loc>https://romhackman.github.io/4Kopen-wiki/credits.html</loc>
+  </url>
 </urlset>
