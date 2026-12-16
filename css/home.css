@@ -9,11 +9,23 @@
     --border: #525a63;
 }
 
+/* Réglages généraux */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
 /* Bannière */
 .header-banner {
     display: block;
     margin: 0 auto;
     width: 25%;
+    max-width: 100%;
     height: auto;
 }
 
@@ -28,7 +40,7 @@
     margin: 10px;
 }
 
-/* Image : 50% */
+/* Image */
 .top-main-home img {
     width: calc(50% - 10px);
     height: auto;
@@ -37,9 +49,8 @@
     border-radius: 15px;
 }
 
-/* Texte : 50% */
+/* Texte */
 .top-main-home p {
-    box-sizing: border-box;
     width: calc(50% - 10px);
     margin: 0;
     padding: clamp(20px, 2.5vw, 45px);
@@ -48,11 +59,10 @@
     color: white;
     border-radius: 15px;
 
-    /* Taille adaptative du texte */
     font-size: clamp(18px, 2vw, 34px);
-
-    /* Espacement entre les lignes */
     line-height: 1.7;
+
+    overflow-wrap: break-word;
 }
 
 /* Liens dans le texte */
@@ -66,27 +76,110 @@
     color: white;
 }
 
-/* Responsive tablette et mobile */
-@media (max-width: 768px) {
+/* Conteneur vidéo YouTube */
+.video {
+    width: calc(100% - 20px);
+    max-width: 800px;
+    aspect-ratio: 16 / 9;
+    margin: 25px auto;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* Iframe YouTube */
+.video iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 15px;
+}
+
+/* Tablettes */
+@media (max-width: 1024px) {
+
+    .header-banner {
+        width: 40%;
+    }
 
     .top-main-home {
-        flex-direction: column;
         gap: 15px;
         padding: 15px;
     }
 
-    .top-main-home img,
     .top-main-home p {
-        width: 100%;
-    }
-
-    .top-main-home p {
-        font-size: clamp(19px, 4.5vw, 27px);
+        font-size: clamp(18px, 2.5vw, 25px);
         line-height: 1.6;
-        padding: 22px;
+        padding: 20px;
     }
+}
 
+/* Smartphones */
+@media (max-width: 768px) {
+
+    /* Bannière */
     .header-banner {
         width: 60%;
+    }
+
+    /* Conteneur principal */
+    .top-main-home {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+        padding: 15px;
+        margin: 8px;
+    }
+
+    /* Image */
+    .top-main-home img {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+    }
+
+    /* Texte */
+    .top-main-home p {
+        width: 100%;
+        font-size: clamp(17px, 4.5vw, 23px);
+        line-height: 1.6;
+        padding: 20px;
+    }
+
+    /* Vidéo */
+    .video {
+        width: calc(100% - 16px);
+        margin: 15px auto;
+        border-radius: 12px;
+    }
+}
+
+/* Petits smartphones */
+@media (max-width: 480px) {
+
+    .header-banner {
+        width: 75%;
+    }
+
+    .top-main-home {
+        padding: 10px;
+        gap: 12px;
+    }
+
+    .top-main-home p {
+        font-size: 17px;
+        line-height: 1.5;
+        padding: 15px;
+        border-radius: 10px;
+    }
+
+    .top-main-home img {
+        border-radius: 10px;
+    }
+
+    .video {
+        width: calc(100% - 20px);
+        margin: 12px auto;
+        border-radius: 10px;
     }
 }

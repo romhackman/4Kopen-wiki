@@ -87,3 +87,221 @@
 .Component {
     padding: 10px;
 }
+:root {
+    --bg-color: transparent;
+    --bg-btn-color: #ffd200;
+    --yellow: #ffd200;
+    --btn-color: #03234b;
+    --border: #525a63;
+}
+
+/* Section GPIO */
+.PIN-GPIO-hardware {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    margin: 30px 0;
+    padding: 10px;
+}
+
+.PIN-GPIO-hardware h2 {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+/* Image et tableau GPIO */
+.gpio-container-info {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 25px;
+    width: 100%;
+    min-width: 0;
+}
+
+.gpio-container-info img {
+    width: auto;
+    height: auto;
+    max-width: 55%;
+    max-height: 500px;
+    object-fit: contain;
+    display: block;
+    transform: rotate(90deg);
+}
+
+.gpio-container-info table {
+    width: auto;
+    flex: 0 0 auto;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.gpio-container-info th,
+.gpio-container-info td {
+    padding: 6px 10px;
+    text-align: center;
+}
+
+/* Résumé */
+.summary {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    min-width: 0;
+}
+
+.summary img {
+    width: 50%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    padding-bottom: 0;
+}
+
+.summary .summary-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.summary h2 {
+    margin-top: 0;
+}
+
+.summary a {
+    margin: 0;
+    padding-right: 10px;
+    color: var(--btn-color);
+    text-decoration: none;
+}
+
+.summary a:hover {
+    text-decoration: underline;
+}
+
+/* Composants */
+.Component {
+    padding: 10px;
+}
+
+/* Tablettes */
+@media (max-width: 1024px) {
+
+    .gpio-container-info {
+        gap: 15px;
+    }
+
+    .gpio-container-info img {
+        max-width: 50%;
+    }
+
+    .gpio-container-info table {
+        font-size: 14px;
+    }
+
+    .gpio-container-info th,
+    .gpio-container-info td {
+        padding: 5px 7px;
+    }
+
+    .summary {
+        gap: 20px;
+    }
+
+    .summary img {
+        width: 45%;
+    }
+}
+
+/* Smartphones */
+@media (max-width: 768px) {
+
+    .PIN-GPIO-hardware {
+        margin: 20px 0;
+        padding: 8px;
+    }
+
+    .gpio-container-info {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .gpio-container-info img {
+        width: 100%;
+        max-width: 450px;
+        max-height: none;
+        height: auto;
+        transform: none;
+    }
+
+    .gpio-container-info table {
+        width: 100%;
+        max-width: 100%;
+        font-size: 13px;
+    }
+
+    .gpio-container-info th,
+    .gpio-container-info td {
+        padding: 6px 4px;
+        overflow-wrap: anywhere;
+    }
+
+    .summary {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .summary img {
+        width: 100%;
+        max-width: 100%;
+        padding-bottom: 0;
+    }
+
+    .summary .summary-content {
+        width: 100%;
+    }
+
+    .Component {
+        padding: 8px;
+    }
+}
+
+/* Petits smartphones */
+@media (max-width: 480px) {
+
+    .PIN-GPIO-hardware {
+        margin: 15px 0;
+        padding: 5px;
+    }
+
+    .PIN-GPIO-hardware h2 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    .gpio-container-info {
+        gap: 15px;
+    }
+
+    .gpio-container-info table {
+        font-size: 11px;
+    }
+
+    .gpio-container-info th,
+    .gpio-container-info td {
+        padding: 5px 3px;
+    }
+
+    .summary {
+        gap: 12px;
+    }
+
+    .summary h2 {
+        font-size: 22px;
+    }
+}

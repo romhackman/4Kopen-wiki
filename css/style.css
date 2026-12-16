@@ -8,19 +8,25 @@
     --border: #525a63;
 }
 
+/* Réglages généraux */
 * {
     box-sizing: border-box;
 }
 
-html,body {
+html,
+body {
     background-color: #fff;
     color: #525a63;
-    font: 131.25%/1.7 Arial,Helvetica,sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 1.7;
     margin: 0;
     padding: 0;
-
+    width: 100%;
+    overflow-x: hidden;
 }
 
+/* Séparateur */
 hr {
     width: 100%;
     border: none;
@@ -28,79 +34,99 @@ hr {
     margin: 10px 0;
 }
 
+/* Navigation */
 .pages-list {
-    padding-top: 10px;
-    padding-bottom: 10px;
+    padding: 10px;
     background-color: var(--blue);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
 }
 
+/* Boutons */
 .btn-page {
     background-color: var(--bg-btn-color);
     color: var(--btn-color);
     text-align: center;
     text-decoration: none;
-    display: inline-block;
-    height: 48px;
-    padding: 14px 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 10px 20px;
     font-size: 16px;
     border-radius: 10px 0 10px 0;
     transition: 0.3s ease;
 }
 
 .btn-page:hover {
-    transform: scale(1.1);
-
+    transform: scale(1.05);
 }
 
+/* Titre */
 .header-title {
     text-align: center;
+    padding: 0 10px;
 }
 
+/* Tableaux */
 table {
-  font-family: Arial, Helvetica, sans-serif;
-  border-collapse: collapse;
-  width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
 }
 
-td, th {
-  border: 1px solid #ddd;
-  padding: 8px;
+td,
+th {
+    border: 1px solid #ddd;
+    padding: 8px;
 }
 
-tr:nth-child(even){background-color: #f2f2f2;}
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
 
-tr:hover {background-color: #ddd;}
+tr:hover {
+    background-color: #ddd;
+}
 
 th {
-  padding-top: 12px;
-  padding-bottom: 12px;
-  text-align: left;
-  background-color: var(--yellow);
-  color: white;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    text-align: left;
+    background-color: var(--yellow);
+    color: var(--blue);
 }
 
+/* Sources */
 .sources {
     padding: 10px;
+    overflow-wrap: break-word;
 }
 
+/* Footer */
 .footer-content {
     color: white;
     background-color: var(--blue);
     display: flex;
     justify-content: space-between;
     gap: 30px;
-    font-size: 20px;
-    padding: 10px 5px;
+    font-size: 18px;
+    padding: 20px 15px;
+    width: 100%;
 }
 
 .column {
     flex: 1;
+    min-width: 0;
     display: flex;
     flex-direction: column;
 }
 
 .column a {
-    color: #767c84;
+    color: #d0d5dc;
+    overflow-wrap: anywhere;
 }
 
 /* Séparation entre les colonnes */
@@ -109,3 +135,116 @@ th {
     padding-left: 30px;
 }
 
+/* Tablettes */
+@media (max-width: 1024px) {
+
+    html,
+    body {
+        font-size: 17px;
+    }
+
+    .footer-content {
+        gap: 20px;
+        font-size: 16px;
+    }
+
+    .column + .column {
+        padding-left: 20px;
+    }
+}
+
+/* Smartphones */
+@media (max-width: 768px) {
+
+    html,
+    body {
+        font-size: 16px;
+    }
+
+    .pages-list {
+        justify-content: center;
+        gap: 8px;
+        padding: 10px;
+    }
+
+    .btn-page {
+        font-size: 14px;
+        min-height: 44px;
+        padding: 8px 12px;
+    }
+
+    .header-title {
+        font-size: 25px;
+    }
+
+    /* Tableau défilant horizontalement */
+    table {
+        font-size: 14px;
+    }
+
+    td,
+    th {
+        padding: 6px;
+    }
+
+    /* Footer vertical */
+    .footer-content {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 15px;
+        font-size: 15px;
+    }
+
+    .column {
+        width: 100%;
+    }
+
+    .column + .column {
+        border-left: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.4);
+        padding-left: 0;
+        padding-top: 15px;
+    }
+}
+
+/* Petits smartphones */
+@media (max-width: 480px) {
+
+    html,
+    body {
+        font-size: 15px;
+    }
+
+    .pages-list {
+        gap: 6px;
+        padding: 8px;
+    }
+
+    .btn-page {
+        font-size: 13px;
+        padding: 8px 10px;
+        min-height: 42px;
+    }
+
+    .header-title {
+        font-size: 21px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    td,
+    th {
+        padding: 5px 4px;
+    }
+
+    .sources {
+        padding: 8px;
+    }
+
+    .footer-content {
+        font-size: 14px;
+        padding: 15px 10px;
+    }
+}
