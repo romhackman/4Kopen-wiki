@@ -1,0 +1,315 @@
+/* =========================================
+   4Kopen Wiki - Information Page
+   STMicroelectronics inspired design
+========================================= */
+
+/* Main content */
+main {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 35px 30px 60px;
+}
+
+/* Sections */
+main section {
+    background: #ffffff;
+    border: none;
+    border-bottom: 1px solid #dce2e8;
+    border-radius: 0;
+    padding: 25px 0 30px;
+    margin: 0;
+    box-shadow: none;
+}
+
+/* Section headings */
+main section h2 {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #003b71;
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0 0 22px;
+    padding: 0 0 14px;
+    border-bottom: 1px solid #dce2e8;
+}
+
+/* Heading icons */
+main section h2 img {
+    width: 26px;
+    height: 26px;
+    flex-shrink: 0;
+}
+
+/* Markdown content */
+.markdown-content {
+    color: #414b56;
+    font-size: 16px;
+    line-height: 1.75;
+    overflow-wrap: anywhere;
+    min-width: 0;
+}
+
+/* Markdown headings */
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3,
+.markdown-content h4 {
+    color: #003b71;
+    font-weight: 600;
+    line-height: 1.35;
+    margin-top: 30px;
+    margin-bottom: 14px;
+}
+
+.markdown-content h1 {
+    font-size: 29px;
+}
+
+.markdown-content h2 {
+    font-size: 23px;
+}
+
+.markdown-content h3 {
+    font-size: 19px;
+}
+
+.markdown-content h4 {
+    font-size: 17px;
+}
+
+/* Paragraphs */
+.markdown-content p {
+    margin: 14px 0;
+}
+
+/* Links */
+.markdown-content a {
+    color: #0072bc;
+    text-decoration: none;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+    transition: color 0.2s ease;
+}
+
+.markdown-content a:hover {
+    color: #003b71;
+    text-decoration: underline;
+}
+
+/* Lists */
+.markdown-content ul,
+.markdown-content ol {
+    padding-left: 25px;
+    margin: 16px 0;
+}
+
+.markdown-content li {
+    padding-left: 4px;
+    margin: 7px 0;
+}
+
+.markdown-content li::marker {
+    color: #0072bc;
+}
+
+/* Important text */
+.markdown-content strong {
+    color: #003b71;
+    font-weight: 600;
+}
+
+/* Blockquotes */
+.markdown-content blockquote {
+    margin: 22px 0;
+    padding: 14px 20px;
+    background: #f1f5f8;
+    border-left: 3px solid #0072bc;
+    border-radius: 0;
+    color: #414b56;
+}
+
+.markdown-content blockquote p {
+    margin: 5px 0;
+}
+
+/* Inline code */
+.markdown-content code {
+    background: #eef2f5;
+    color: #005b96;
+    padding: 3px 6px;
+    border-radius: 3px;
+    font-family: Consolas, Monaco, monospace;
+    font-size: 0.9em;
+}
+
+/* Code blocks */
+.markdown-content pre {
+    background: #172b40;
+    color: #edf3f8;
+    padding: 20px;
+    border-radius: 3px;
+    overflow-x: auto;
+    margin: 22px 0;
+    border: none;
+}
+
+.markdown-content pre code {
+    background: none;
+    color: inherit;
+    padding: 0;
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+/* Markdown images */
+.markdown-content img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 22px auto;
+    border-radius: 2px;
+}
+
+/* Markdown tables */
+.markdown-content table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 22px 0;
+    font-size: 15px;
+}
+
+.markdown-content th {
+    background: #003b71;
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+}
+
+.markdown-content th,
+.markdown-content td {
+    padding: 12px 15px;
+    border: 1px solid #dce2e8;
+}
+
+.markdown-content td {
+    color: #414b56;
+}
+
+.markdown-content tr:nth-child(even) {
+    background: #f5f7f9;
+}
+
+/* Horizontal rules */
+.markdown-content hr {
+    border: none;
+    border-top: 1px solid #dce2e8;
+    margin: 28px 0;
+}
+
+/* Notes and warnings */
+.markdown-content .warning,
+.markdown-content .note,
+.markdown-content .tip {
+    padding: 14px 18px;
+    margin: 18px 0;
+    border-radius: 2px;
+    background: #f1f5f8;
+    border-left: 3px solid #0072bc;
+}
+
+/* =========================================
+   Tablet layout
+========================================= */
+
+@media (max-width: 768px) {
+
+    main {
+        padding: 25px 20px 40px;
+    }
+
+    main section {
+        padding: 22px 0;
+    }
+
+    main section h2 {
+        font-size: 22px;
+    }
+
+    .markdown-content h1 {
+        font-size: 26px;
+    }
+
+    .markdown-content h2 {
+        font-size: 21px;
+    }
+
+    .markdown-content h3 {
+        font-size: 18px;
+    }
+
+    .markdown-content pre {
+        padding: 15px;
+    }
+
+    .markdown-content table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+
+/* =========================================
+   Smartphone layout
+========================================= */
+
+@media (max-width: 480px) {
+
+    main {
+        padding: 18px 14px 30px;
+    }
+
+    main section {
+        padding: 18px 0;
+    }
+
+    main section h2 {
+        font-size: 20px;
+        gap: 10px;
+    }
+
+    main section h2 img {
+        width: 23px;
+        height: 23px;
+    }
+
+    .markdown-content {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .markdown-content h1 {
+        font-size: 23px;
+    }
+
+    .markdown-content h2 {
+        font-size: 19px;
+    }
+
+    .markdown-content h3 {
+        font-size: 17px;
+    }
+
+    .markdown-content pre {
+        padding: 12px;
+    }
+
+    .markdown-content pre code {
+        font-size: 12px;
+    }
+
+    .markdown-content blockquote {
+        padding: 11px 14px;
+    }
+}

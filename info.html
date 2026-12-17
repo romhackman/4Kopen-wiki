@@ -27,6 +27,7 @@
     <meta property="og:locale" content="en_US">
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/info.css">
     <link rel="manifest" href="manifest.json">
     <meta name="theme-color" content="#1e1e1e">
 
@@ -46,7 +47,44 @@
     </header>
 
     <main>
-        <h1>This page is empty for the moment</h1>
+
+        <section id="readme">
+            <h2>
+                <img src="https://api.iconify.design/solar/home-2-bold-duotone.svg"
+                    width="24" height="24" alt="">
+                About
+            </h2>
+            <div class="markdown-content" data-file="readme.md">
+                Loading...
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="security">
+            <h2>
+                <img src="https://api.iconify.design/solar/shield-check-bold-duotone.svg"
+                    width="24" height="24" alt="">
+                Security
+            </h2>
+            <div class="markdown-content" data-file="SECURITY.md">
+                Loading...
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="contributing">
+            <h2>
+                <img src="https://api.iconify.design/solar/users-group-rounded-bold-duotone.svg"
+                    width="24" height="24" alt="">
+                Contributing
+            </h2>
+            <div class="markdown-content" data-file="CONTRIBUTING.md">
+                Loading...
+            </div>
+        </section>
+
     </main>
 
     <footer class="footer">
@@ -87,5 +125,33 @@
         </div>
 
     </footer>
+
+<!-- Markdown parser -->
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+<script>
+    const repository =
+        "https://raw.githubusercontent.com/romhackman/4Kopen-wiki/main/";
+
+    document.querySelectorAll(".markdown-content").forEach(async (element) => {
+        const file = element.dataset.file;
+
+        try {
+            const response = await fetch(repository + file);
+
+            if (!response.ok) {
+                throw new Error("Unable to load " + file);
+            }
+
+            const markdown = await response.text();
+
+            element.innerHTML = marked.parse(markdown);
+
+        } catch (error) {
+            element.textContent = "Unable to load " + file + ".";
+            console.error(error);
+        }
+    });
+</script>
 </body>
 </html>
